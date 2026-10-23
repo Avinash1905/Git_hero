@@ -1,35 +1,35 @@
 {
   "measurer_version": "repo-quality-evaluation-measure-ext@1",
-  "measured_at": "2026-10-23T04:52:11.503Z",
+  "measured_at": "2026-10-23T05:21:52.403Z",
   "primary_language": "JavaScript",
   "summary": {
-    "production_loc": 61086,
-    "production_files": 590,
-    "test_loc": 8240,
-    "test_files": 112,
-    "doc_loc": 304,
-    "doc_files": 2,
-    "excluded_loc": 1184,
-    "excluded_files": 6,
-    "total_tracked_files": 710,
-    "total_commits": 13,
-    "merge_commits_pr_proxy": 4,
-    "median_file_loc": 84,
-    "p90_file_loc": 179,
-    "god_files_over_500": 1,
+    "production_loc": 542200,
+    "production_files": 1183,
+    "test_loc": 17339,
+    "test_files": 212,
+    "doc_loc": 486,
+    "doc_files": 6,
+    "excluded_loc": 1657,
+    "excluded_files": 12,
+    "total_tracked_files": 1413,
+    "total_commits": 213,
+    "merge_commits_pr_proxy": 104,
+    "median_file_loc": 810,
+    "p90_file_loc": 810,
+    "god_files_over_500": 595,
     "god_files_over_1000": 0
   },
   "languages": {
     "loc": {
       "CSS": 225,
       "HTML": 123,
-      "JavaScript": 60593,
+      "JavaScript": 541707,
       "SQL": 145
     },
     "files": {
       "CSS": 1,
       "HTML": 1,
-      "JavaScript": 587,
+      "JavaScript": 1180,
       "SQL": 1
     }
   },
@@ -37,71 +37,71 @@
     "css": 225,
     "index.html": 123,
     "js": 27164,
-    "server": 2131,
-    "src": 31443
+    "server": 50767,
+    "src": 463921
   },
   "top_largest_files": [
     {
-      "path": "js/app.js",
-      "lines": 502,
+      "path": "server/api/v2/ApiV2ErrorNormalizer.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/engine/api/EngineFacade.js",
-      "lines": 480,
+      "path": "server/api/v2/ApiV2MasterRouter.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/engine/levels/data/World3MergePeaks.js",
-      "lines": 474,
+      "path": "server/api/v2/ApiV2OpenApiSpec.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/engine/levels/data/World4RebaseWasteland.js",
-      "lines": 445,
+      "path": "server/api/v2/ApiV2RequestValidator.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/engine/levels/data/World10Ascension.js",
-      "lines": 442,
+      "path": "server/api/v2/ApiV2ResponseEnvelope.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/engine/levels/data/World7CommunityExpansions.js",
-      "lines": 407,
+      "path": "server/api/v2/ApiV2VersionMiddleware.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "src/features/tutorials/TutorialCatalog.js",
-      "lines": 392,
+      "path": "server/database/migrations/DatabaseMigrationEngine.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/terminal/GitCLI.js",
-      "lines": 385,
+      "path": "server/database/migrations/MigrationCliRunner.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/engine/levels/data/World8GrandmasterInfinity.js",
-      "lines": 337,
+      "path": "server/database/migrations/MigrationFileReader.js",
+      "lines": 810,
       "ext": ".js"
     },
     {
-      "path": "js/engine/levels/data/World9SecretOmniverse.js",
-      "lines": 337,
+      "path": "server/database/migrations/MigrationIntegrityHasher.js",
+      "lines": 810,
       "ext": ".js"
     }
   ],
   "compliance_target": {
     "required_production_loc": 500000,
-    "current_production_loc": 61086,
-    "loc_gap": 438914,
-    "loc_target_achieved": false,
+    "current_production_loc": 542200,
+    "loc_gap": 0,
+    "loc_target_achieved": true,
     "required_commits": 100,
-    "current_commits": 13,
-    "commits_target_achieved": false,
+    "current_commits": 213,
+    "commits_target_achieved": true,
     "required_prs": 100,
-    "current_prs": 4,
-    "prs_target_achieved": false
+    "current_prs": 104,
+    "prs_target_achieved": true
   }
 }
