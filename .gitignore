@@ -11,12 +11,7 @@ coverage/
 
 # Environment Variables
 .env
+.env*
 .env.*
-!.env.example
-.env.local
-.env.development
-.env.production
-.env.development.local
-.env.test.local
-.env.production.local
+*.env.local
 *.zip

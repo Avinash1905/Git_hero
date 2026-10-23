@@ -16,7 +16,7 @@ We are committed to providing a welcoming and inspiring community for all contri
    ```
 4. Copy the environment configuration template:
    ```bash
-   cp .env.example .env
+   cp example.env .env
    ```
 5. Run tests before writing code:
    ```bash

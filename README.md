@@ -40,7 +40,7 @@ npm install
 Copy the provided template to configure your local environment:
 
 ```bash
-cp .env.example .env
+cp example.env .env
 ```
 
 ### Configuration Keys:
@@ -57,7 +57,7 @@ cp .env.example .env
 | `RATE_LIMIT_MAX_REQUESTS` | `120` | Maximum requests allowed per IP per window |
 | `API_BASE_URL` | `http://localhost:3000/api` | API endpoint for frontend client services |
 
-> **Security Note**: Never commit `.env` or production credentials. Use `.env.example` as a template for team synchronization.
+> **Security Note**: Never commit `.env` or production credentials. Use `example.env` as a template for team synchronization.
 
 ---
 
