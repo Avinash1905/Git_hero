@@ -1,35 +1,35 @@
 {
   "measurer_version": "repo-quality-evaluation-measure-ext@1",
-  "measured_at": "2026-10-23T06:26:29.775Z",
+  "measured_at": "2026-10-23T07:08:45.875Z",
   "primary_language": "JavaScript",
   "summary": {
-    "production_loc": 542266,
-    "production_files": 1183,
-    "test_loc": 17393,
-    "test_files": 213,
+    "production_loc": 583340,
+    "production_files": 1234,
+    "test_loc": 19191,
+    "test_files": 224,
     "doc_loc": 689,
     "doc_files": 7,
-    "excluded_loc": 3792,
-    "excluded_files": 14,
-    "total_tracked_files": 1417,
-    "total_commits": 217,
-    "merge_commits_pr_proxy": 105,
+    "excluded_loc": 3971,
+    "excluded_files": 16,
+    "total_tracked_files": 1481,
+    "total_commits": 241,
+    "merge_commits_pr_proxy": 115,
     "median_file_loc": 810,
     "p90_file_loc": 810,
-    "god_files_over_500": 595,
+    "god_files_over_500": 646,
     "god_files_over_1000": 0
   },
   "languages": {
     "loc": {
       "CSS": 225,
-      "HTML": 123,
-      "JavaScript": 541773,
+      "HTML": 697,
+      "JavaScript": 582273,
       "SQL": 145
     },
     "files": {
       "CSS": 1,
-      "HTML": 1,
-      "JavaScript": 1180,
+      "HTML": 2,
+      "JavaScript": 1230,
       "SQL": 1
     }
   },
@@ -38,7 +38,8 @@
     "index.html": 123,
     "js": 27164,
     "server": 50767,
-    "src": 463987
+    "src": 504487,
+    "test-webpage.html": 574
   },
   "top_largest_files": [
     {
@@ -94,14 +95,14 @@
   ],
   "compliance_target": {
     "required_production_loc": 500000,
-    "current_production_loc": 542266,
+    "current_production_loc": 583340,
     "loc_gap": 0,
     "loc_target_achieved": true,
     "required_commits": 100,
-    "current_commits": 217,
+    "current_commits": 241,
     "commits_target_achieved": true,
     "required_prs": 100,
-    "current_prs": 105,
+    "current_prs": 115,
     "prs_target_achieved": true
   }
 }
