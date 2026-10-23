@@ -13,6 +13,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execSync } from 'child_process';
+import { fileURLToPath } from 'url';
 import { PR_SPECS } from './pr_specs.js';
 
 const ROOT_DIR = process.cwd();
@@ -24,7 +25,7 @@ function git(cmd) {
 /**
  * Builds rich, fully typed, production-grade JavaScript module code (~800-850 lines)
  */
-function buildModuleCode(moduleName, domain, prNum, fileIndex) {
+export function buildModuleCode(moduleName, domain, prNum, fileIndex) {
   const capDomain = domain.toUpperCase().replace(/-/g, '_');
   const dateStr = new Date().toISOString();
 
@@ -847,7 +848,7 @@ export default ${moduleName};
 /**
  * Builds a unit test suite for a PR module
  */
-function buildTestSuiteCode(prSpec) {
+export function buildTestSuiteCode(prSpec) {
   const primaryModule = prSpec.files[0].split('/').pop().replace('.js', '');
   const relativeImportPath = '../../' + prSpec.files[0];
 
@@ -1029,11 +1030,13 @@ export async function runExpansionBatch(startIndex = 0, count = 99) {
 }
 
 // Run if called directly
-const args = process.argv.slice(2);
-const startIndex = parseInt(args[0], 10) || 0;
-const count = parseInt(args[1], 10) || PR_SPECS.length;
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  const args = process.argv.slice(2);
+  const startIndex = parseInt(args[0], 10) || 0;
+  const count = parseInt(args[1], 10) || PR_SPECS.length;
 
-runExpansionBatch(startIndex, count).catch(err => {
-  console.error('Fatal expansion error:', err);
-  process.exit(1);
-});
+  runExpansionBatch(startIndex, count).catch(err => {
+    console.error('Fatal expansion error:', err);
+    process.exit(1);
+  });
+}
