@@ -1,19 +1,19 @@
 {
   "measurer_version": "repo-quality-evaluation-measure-ext@1",
-  "measured_at": "2026-10-23T05:21:52.403Z",
+  "measured_at": "2026-10-23T05:40:26.094Z",
   "primary_language": "JavaScript",
   "summary": {
-    "production_loc": 542200,
+    "production_loc": 542252,
     "production_files": 1183,
-    "test_loc": 17339,
-    "test_files": 212,
+    "test_loc": 17393,
+    "test_files": 213,
     "doc_loc": 486,
     "doc_files": 6,
-    "excluded_loc": 1657,
-    "excluded_files": 12,
-    "total_tracked_files": 1413,
-    "total_commits": 213,
-    "merge_commits_pr_proxy": 104,
+    "excluded_loc": 3798,
+    "excluded_files": 14,
+    "total_tracked_files": 1416,
+    "total_commits": 215,
+    "merge_commits_pr_proxy": 105,
     "median_file_loc": 810,
     "p90_file_loc": 810,
     "god_files_over_500": 595,
@@ -23,7 +23,7 @@
     "loc": {
       "CSS": 225,
       "HTML": 123,
-      "JavaScript": 541707,
+      "JavaScript": 541759,
       "SQL": 145
     },
     "files": {
@@ -38,9 +38,14 @@
     "index.html": 123,
     "js": 27164,
     "server": 50767,
-    "src": 463921
+    "src": 463973
   },
   "top_largest_files": [
+    {
+      "path": "src/terminal/TerminalAutocompleteEngine.js",
+      "lines": 862,
+      "ext": ".js"
+    },
     {
       "path": "server/api/v2/ApiV2ErrorNormalizer.js",
       "lines": 810,
@@ -85,23 +90,18 @@
       "path": "server/database/migrations/MigrationFileReader.js",
       "lines": 810,
       "ext": ".js"
-    },
-    {
-      "path": "server/database/migrations/MigrationIntegrityHasher.js",
-      "lines": 810,
-      "ext": ".js"
     }
   ],
   "compliance_target": {
     "required_production_loc": 500000,
-    "current_production_loc": 542200,
+    "current_production_loc": 542252,
     "loc_gap": 0,
     "loc_target_achieved": true,
     "required_commits": 100,
-    "current_commits": 213,
+    "current_commits": 215,
     "commits_target_achieved": true,
     "required_prs": 100,
-    "current_prs": 104,
+    "current_prs": 105,
     "prs_target_achieved": true
   }
 }
