@@ -1,18 +1,18 @@
 {
   "measurer_version": "repo-quality-evaluation-measure-ext@1",
-  "measured_at": "2026-10-23T05:48:46.744Z",
+  "measured_at": "2026-10-23T06:26:29.775Z",
   "primary_language": "JavaScript",
   "summary": {
-    "production_loc": 542252,
+    "production_loc": 542266,
     "production_files": 1183,
     "test_loc": 17393,
     "test_files": 213,
     "doc_loc": 689,
     "doc_files": 7,
-    "excluded_loc": 3791,
+    "excluded_loc": 3792,
     "excluded_files": 14,
     "total_tracked_files": 1417,
-    "total_commits": 216,
+    "total_commits": 217,
     "merge_commits_pr_proxy": 105,
     "median_file_loc": 810,
     "p90_file_loc": 810,
@@ -23,7 +23,7 @@
     "loc": {
       "CSS": 225,
       "HTML": 123,
-      "JavaScript": 541759,
+      "JavaScript": 541773,
       "SQL": 145
     },
     "files": {
@@ -38,7 +38,7 @@
     "index.html": 123,
     "js": 27164,
     "server": 50767,
-    "src": 463973
+    "src": 463987
   },
   "top_largest_files": [
     {
@@ -94,11 +94,11 @@
   ],
   "compliance_target": {
     "required_production_loc": 500000,
-    "current_production_loc": 542252,
+    "current_production_loc": 542266,
     "loc_gap": 0,
     "loc_target_achieved": true,
     "required_commits": 100,
-    "current_commits": 216,
+    "current_commits": 217,
     "commits_target_achieved": true,
     "required_prs": 100,
     "current_prs": 105,

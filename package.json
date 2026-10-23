@@ -8,9 +8,10 @@
     "start": "node server/server.js",
     "dev": "node server/server.js",
     "test": "node tests/integration.test.js",
+    "test:webpage": "node tests/frontend/webpage_functions.test.js",
     "test:frontend": "node tests/frontend/master_frontend_runner.js",
     "test:master": "node tests/master_suite_runner.js",
-    "test:all": "node tests/integration.test.js && node tests/master_suite_runner.js && node tests/frontend/master_frontend_runner.js && node tests/generated/master_generated_runner.js",
+    "test:all": "node tests/integration.test.js && node tests/master_suite_runner.js && node tests/frontend/master_frontend_runner.js && node tests/frontend/webpage_functions.test.js && node tests/generated/master_generated_runner.js",
     "measure:trainplex": "node scripts/measure_trainplex.js",
     "count:loc": "node scripts/measure_trainplex.js",
     "test:generated": "node tests/generated/master_generated_runner.js"

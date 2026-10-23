@@ -25,6 +25,20 @@ export class AuthManager {
   }
 
   /**
+   * Check if user is currently authenticated
+   */
+  static isAuthenticated() {
+    return authService.isAuthenticated();
+  }
+
+  /**
+   * Get active user record
+   */
+  static getUser() {
+    return authService.getUser();
+  }
+
+  /**
    * Log in user and navigate to target route
    */
   static async login(usernameOrEmail, password) {
