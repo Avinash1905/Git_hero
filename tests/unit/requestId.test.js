@@ -1,7 +1,5 @@
-'use strict';
-
-const assert = require('assert');
-const { generateRequestId } = require('../../server/utils/requestId');
+import assert from 'assert';
+import { generateRequestId } from '../../server/utils/requestId.js';
 
 assert.strictEqual(generateRequestId('  req-123  '), 'req-123', 'Should trim and preserve valid existing request ID');
 const generated = generateRequestId('');
