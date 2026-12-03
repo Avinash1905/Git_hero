@@ -1,0 +1,1 @@
+import crypto from 'crypto'; export function verifyHmac(payload, secret, sig) { const exp = crypto.createHmac('sha256', secret).update(payload).digest('hex'); return exp.length === sig.length && crypto.timingSafeEqual(Buffer.from(exp), Buffer.from(sig)); }
