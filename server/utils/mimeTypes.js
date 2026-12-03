@@ -1,0 +1,1 @@
+export function getMimeType(ext) { const map = { '.html': 'text/html', '.js': 'application/javascript', '.json': 'application/json', '.css': 'text/css' }; return map[String(ext).toLowerCase()] || 'application/octet-stream'; }
