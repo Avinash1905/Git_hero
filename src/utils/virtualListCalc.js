@@ -1,0 +1,1 @@
+export function getVisibleRange(scrollTop, itemHeight, viewportHeight, total) { const start = Math.floor(scrollTop / itemHeight); const count = Math.ceil(viewportHeight / itemHeight) + 1; return { start, end: Math.min(total, start + count) }; }
