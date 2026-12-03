@@ -1,0 +1,1 @@
+export class RedoStack { constructor(max = 50) { this.max = max; this.items = []; } push(s) { this.items.push(s); if (this.items.length > this.max) this.items.shift(); } pop() { return this.items.pop(); } }
