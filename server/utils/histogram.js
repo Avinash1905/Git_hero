@@ -1,0 +1,1 @@
+export function computeStats(values) { if (!values.length) return { min: 0, max: 0, avg: 0 }; const sum = values.reduce((a, b) => a + b, 0); return { min: Math.min(...values), max: Math.max(...values), avg: sum / values.length }; }
