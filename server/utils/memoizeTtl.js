@@ -1,0 +1,1 @@
+export function memoizeWithTtl(fn, ttlMs = 1000) { const cache = new Map(); return (k, now = Date.now()) => { const hit = cache.get(k); if (hit && now - hit.ts < ttlMs) return hit.val; const val = fn(k); cache.set(k, { val, ts: now }); return val; }; }
