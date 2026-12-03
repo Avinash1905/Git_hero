@@ -1,0 +1,1 @@
+export function hasCycle(adj) { const vis = new Set(), stack = new Set(); const dfs = u => { vis.add(u); stack.add(u); for (const v of adj[u] || []) { if (!vis.has(v) && dfs(v)) return true; if (stack.has(v)) return true; } stack.delete(u); return false; }; return Object.keys(adj).some(n => !vis.has(n) && dfs(n)); }
