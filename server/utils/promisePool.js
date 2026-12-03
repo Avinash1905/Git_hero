@@ -1,0 +1,1 @@
+export async function runWithConcurrency(tasks, limit = 4) { const res = []; for (let i = 0; i < tasks.length; i += limit) res.push(...await Promise.all(tasks.slice(i, i + limit).map(fn => fn()))); return res; }
